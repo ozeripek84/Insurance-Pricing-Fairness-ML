@@ -110,6 +110,7 @@ class Boosting:
     def __init__(self, market: Market, what: str, settings: dict, one_way: bool = False) -> None:
         check_known(market)
         self.market, self.what, self.settings, self.one_way = market, what, settings, one_way
+        self.levels: dict[str, list[str]] = {}
 
     def _columns(self, table: pd.DataFrame) -> pd.DataFrame:
         x = table[self.market.inputs].copy()
@@ -118,7 +119,8 @@ class Boosting:
         return x
 
     def fit(self, table, y, weight, seed: int = 0, start=None) -> "Boosting":
-        self.levels = {c: sorted(table[c].unique()) for c in self.market.names}
+        if not self.levels:
+            self.levels = {c: sorted(table[c].unique()) for c in self.market.names}
         up = [int(self.one_way and c in self.market.up) for c in self.market.inputs]
         self.model = lgb.LGBMRegressor(
             objective="poisson" if self.what == "number" else "gamma",
@@ -173,6 +175,8 @@ class Tariff:
         for model, what in ((self.number, "number"), (self.size, "size")):
             rows, y, weight = target(table, what)
             model.fit(rows, y, weight, seed=seed)
+            if what == "number" and isinstance(model, Boosting):
+                self.size.levels = model.levels  # a name without a claim keeps its code
         return self
 
     def premium(self, table: pd.DataFrame) -> np.ndarray:

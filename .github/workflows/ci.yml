@@ -14,3 +14,11 @@ jobs:
       - run: uv run ruff check .
       - run: uv run ruff format --check .
       - run: uv run pytest -q
+      - name: Every number of the README is the measured one
+        run: uv run python evals/readme.py --check
+      - name: A changed number is caught
+        run: |
+          sed -i '0,/<!--=data\/france\/policies:n-->[0-9,]*/s//<!--=data\/france\/policies:n-->1/' README.md
+          if git diff --quiet README.md; then exit 1; fi
+          if uv run python evals/readme.py --check; then exit 1; fi
+          git checkout README.md

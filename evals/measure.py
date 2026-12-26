@@ -1,10 +1,11 @@
 """From the prices in cache/ to every number in the README: evals/results/measured.json.
 
-uv run python evals/measure.py
+uv run python evals/measure.py [--only market]
 
 The file it writes holds only sums over many policies.
 """
 
+import argparse
 import json
 import statistics
 
@@ -13,8 +14,8 @@ import pandas as pd
 import run
 from sklearn.metrics import roc_auc_score
 
-from fair_pricing import data, metrics, models
-from fair_pricing.data import ALL, CLAIMS, KEY, LOSS, PAID, YEARS
+from fair_pricing import data, metrics, models, product
+from fair_pricing.data import ALL, CLAIMS, KEY, LOSS, PAID, POLICY, YEARS
 from fair_pricing.markets import MARKETS
 
 RESULTS = data.ROOT / "evals" / "results"
@@ -286,6 +287,13 @@ def fairness(book: Book) -> dict:
             },
         }
         out[name] = found
+    # The same trees, columns and policies, only another seed: how much do prices move by chance?
+    one, two = (book.corrected(p) for p in book.prices("boosting")[:2])
+    moved = np.abs(one / two - 1)
+    out["boosting trained twice, policies moved by over"] = {
+        f"{100 * t:g}%": round(float(book.years[moved > t].sum() / book.years.sum()), 4)
+        for t in (0.01, 0.02, 0.05)
+    }
     return out
 
 
@@ -307,12 +315,21 @@ def regions(book: Book) -> dict:
         a, b = (metrics.poisson(y, p) * w for p in (guest, home))
         out[f"{name}, cost of a new region"] = deviance_gap(book, a, b, w)
     where = book.test["Region"].to_numpy()
+    market = MARKETS["france"].without("Region")
+    levels = {c: sorted(book.test[c].unique()) for c in market.names}
     for region in sorted(set(where)):
         me = where == region
+        others = book.test[~me]
+        cuts = {c: product.edges(others[c].to_numpy()) for c in market.groups}
+        then, now = (product.shares(t, market, cuts, levels) for t in (others, book.test[me]))
+        shift = {c: metrics.psi(then[c], now[c]) for c in now}
+        most = max(shift, key=shift.get)
         row = {
             "region": region,
             "years": round(float(w[me].sum())),
             "claims": int(book.claims[me].sum()),
+            "column that differs most": most,
+            "PSI": round(float(shift[most]), 3),
         }
         for name in ("glm", "boosting"):
             for form in ("home", "guest"):
@@ -360,10 +377,24 @@ def controls(book: Book) -> dict:
     }
 
 
+def openml_facts(whole: pd.DataFrame) -> dict:
+    """The copy of the French file that most tutorials use, against the current version."""
+    copy = run.openml()
+    paid = whole.set_index(POLICY)[PAID].reindex(copy.index).fillna(0)
+    without = copy - paid
+    return {
+        "policies": len(copy),
+        "claims": int(copy.sum()),
+        "claims without an amount": int(without.sum()),
+        "policies with such claims": int((without > 0).sum()),
+    }
+
+
 def book_facts(book: Book) -> dict:
     whole = run.everyone(book.country)
     size = whole.groupby(KEY).size()
-    return {
+    extra = {"openml": openml_facts(whole)} if book.country == "france" else {}
+    return extra | {
         "policies": len(whole),
         "cars and drivers": len(size),
         "rows that share car and driver": round(float(size[size > 1].sum() / len(whole)), 4),
@@ -377,18 +408,23 @@ def book_facts(book: Book) -> dict:
 
 
 def main() -> None:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--only", help="measure this part again and keep the rest")
+    only = parser.parse_args().only
+    file = RESULTS / "measured.json"
+    result = json.loads(file.read_text()) if only else {}
     books = {c: Book(c) for c in MARKETS}
-    result = {}
     for name, part, countries in (
         ("data", book_facts, MARKETS), ("ladder", ladder, MARKETS), ("balance", balance, MARKETS),
         ("market", market, MARKETS), ("fairness", fairness, MARKETS),
         ("regions", regions, ["france"]), ("controls", controls, ["france"]),
     ):  # fmt: skip
-        result[name] = {c: part(books[c]) for c in countries}
-        print(name, flush=True)
+        if only in (None, name):
+            result[name] = {c: part(books[c]) for c in countries}
+            print(name, flush=True)
     result["costs"] = {n: books["france"].note(n) for n in models.LADDER}
     RESULTS.mkdir(exist_ok=True)
-    (RESULTS / "measured.json").write_text(json.dumps(result, indent=1) + "\n")
+    file.write_text(json.dumps(result, indent=1) + "\n")
 
 
 if __name__ == "__main__":

@@ -1,0 +1,42 @@
+# Trains the shipped tariffs from the publisher's data, runs the commands of the README on an empty machine, and turns
+# red if the French tariff sorts the test policies worse than the floor or misses the total by over 10%.
+name: Quality
+on:
+  push:
+    paths: ["src/**", "pyproject.toml", "uv.lock", ".github/workflows/quality.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+env:
+  FLOOR: "0.32" # Gini, France, test policies
+jobs:
+  gate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v10.4.2
+      - uses: actions/cache@v6
+        with:
+          path: data
+          key: policies-${{ hashFiles('src/fair_pricing/data.py') }}
+      - run: uv sync --locked
+      - run: uv run pricing train
+      - run: uv run pricing gate --gini "$FLOOR"
+      - name: The gate can turn red
+        run: |
+          if uv run pricing gate --gini 0.9; then exit 1; fi
+          if uv run pricing gate --gini "$FLOOR" --off 0.001; then exit 1; fi
+      - run: uv run pricing check
+      - run: uv run pricing check --country belgium
+      - run: uv run pricing price --out prices.csv && wc -l prices.csv
+      - name: The service answers and refuses
+        run: |
+          uv run pricing serve & sleep 15
+          curl -sf http://127.0.0.1:8000/health
+          one='{"DrivAge":22,"BonusMalus":95,"VehAge":8,"VehPower":6,"Density":5000,"VehBrand":"B1","VehGas":"Regular","Region":"Ile-de-France"}'
+          ask() { curl -s -o answer.json -w '%{http_code}' http://127.0.0.1:8000/france/price -H "content-type: application/json" -d "$1"; }
+          test "$(ask "$one")" = 200 && cat answer.json
+          grep -q "Not insurance advice" answer.json && grep -q '"outside_training_range":\[\]' answer.json
+          test "$(ask "${one/22/12}")" = 422
+          test "$(ask "${one/\{/\{\"sex\":\"female\",}")" = 422

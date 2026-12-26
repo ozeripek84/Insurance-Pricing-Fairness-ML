@@ -1,0 +1,517 @@
+{
+ "france": {
+  "full": {
+   "policies": 136733,
+   "columns that moved": {},
+   "highest shift": 0.001,
+   "result": {
+    "glm": {
+     "premiums over claims": 1.0239,
+     "in tenths, cheapest first": [
+      1.137,
+      0.853,
+      1.238,
+      1.096,
+      1.008,
+      0.983,
+      1.063,
+      0.951,
+      1.097,
+      0.992
+     ],
+     "gini": 0.3145,
+     "deviance": 73.3991
+    },
+    "boosting": {
+     "premiums over claims": 1.0244,
+     "in tenths, cheapest first": [
+      0.861,
+      1.174,
+      1.204,
+      1.178,
+      0.958,
+      0.926,
+      1.151,
+      0.785,
+      1.141,
+      1.046
+     ],
+     "gini": 0.3392,
+     "deviance": 72.6799
+    }
+   },
+   "seconds": 19.9
+  },
+  "browser": {
+   "glm": {
+    "premiums over claims": 1.0239,
+    "gini": 0.3145,
+    "deviance": 73.3991
+   },
+   "boosting": {
+    "premiums over claims": 1.0254,
+    "gini": 0.326,
+    "deviance": 73.0262
+   }
+  },
+  "size, MB": 2.87,
+  "groups": {
+   "under 26": {
+    "years": 3266,
+    "claims": 527,
+    "mean premium": 316.03,
+    "claims over premiums": {
+     "value": 1.137,
+     "low": 0.827,
+     "high": 1.5646
+    }
+   },
+   "26 to 40": {
+    "years": 23003,
+    "claims": 1680,
+    "mean premium": 138.27,
+    "claims over premiums": {
+     "value": 0.8867,
+     "low": 0.7661,
+     "high": 1.0266
+    }
+   },
+   "41 to 64": {
+    "years": 36476,
+    "claims": 2649,
+    "mean premium": 130.53,
+    "claims over premiums": {
+     "value": 0.9825,
+     "low": 0.8717,
+     "high": 1.0994
+    }
+   },
+   "65 and older": {
+    "years": 9369,
+    "claims": 595,
+    "mean premium": 120.34,
+    "claims over premiums": {
+     "value": 1.0552,
+     "low": 0.7785,
+     "high": 1.4007
+    }
+   }
+  }
+ },
+ "examples": {
+  "a young driver in a city": {
+   "glm": 266.32,
+   "boosting": 401.34,
+   "policy": {
+    "DrivAge": 22,
+    "BonusMalus": 95,
+    "VehAge": 8,
+    "VehPower": 6,
+    "Density": 5000,
+    "VehBrand": "B1",
+    "VehGas": "Regular",
+    "Region": "Ile-de-France"
+   },
+   "reasons": {
+    "DrivAge": {
+     "group": "from 21",
+     "glm": 0.869,
+     "boosting": 0.98
+    },
+    "BonusMalus": {
+     "group": "from 85",
+     "glm": 2.156,
+     "boosting": 2.507
+    },
+    "VehAge": {
+     "group": "from 5",
+     "glm": 1.035,
+     "boosting": 1.095
+    },
+    "VehPower": {
+     "group": "from 6",
+     "glm": 1.023,
+     "boosting": 1.005
+    },
+    "Density": {
+     "group": "from 3000",
+     "glm": 1.182,
+     "boosting": 1.197
+    },
+    "VehBrand": {
+     "group": "B1",
+     "glm": 1.073,
+     "boosting": 1.082
+    },
+    "VehGas": {
+     "group": "Regular",
+     "glm": 0.953,
+     "boosting": 0.955
+    },
+    "Region": {
+     "group": "Ile-de-France",
+     "glm": 0.922,
+     "boosting": 0.945
+    }
+   }
+  },
+  "an experienced driver in the country": {
+   "glm": 98.26,
+   "boosting": 89.44,
+   "policy": {
+    "DrivAge": 55,
+    "BonusMalus": 50,
+    "VehAge": 8,
+    "VehPower": 6,
+    "Density": 60,
+    "VehBrand": "B1",
+    "VehGas": "Diesel",
+    "Region": "Centre"
+   },
+   "reasons": {
+    "DrivAge": {
+     "group": "from 51",
+     "glm": 1.123,
+     "boosting": 1.126
+    },
+    "BonusMalus": {
+     "group": "under 51",
+     "glm": 0.719,
+     "boosting": 0.644
+    },
+    "VehAge": {
+     "group": "from 5",
+     "glm": 1.035,
+     "boosting": 1.041
+    },
+    "VehPower": {
+     "group": "from 6",
+     "glm": 1.023,
+     "boosting": 1.023
+    },
+    "Density": {
+     "group": "from 50",
+     "glm": 0.869,
+     "boosting": 0.896
+    },
+    "VehBrand": {
+     "group": "B1",
+     "glm": 1.073,
+     "boosting": 1.039
+    },
+    "VehGas": {
+     "group": "Diesel",
+     "glm": 1.054,
+     "boosting": 1.041
+    },
+    "Region": {
+     "group": "Centre",
+     "glm": 0.97,
+     "boosting": 0.94
+    }
+   }
+  }
+ },
+ "factors": {
+  "number": {
+   "DrivAge": {
+    "from 21": 1.0,
+    "from 26": 0.8000250938881197,
+    "from 31": 0.9726828041203454,
+    "from 41": 1.3938025339431475,
+    "from 51": 1.3774641127562266,
+    "from 61": 1.3001853841869988,
+    "from 71": 1.3834735564963434,
+    "under 21": 1.6587611456298528
+   },
+   "BonusMalus": {
+    "from 100": 1.0,
+    "from 101": 1.6909958961690965,
+    "from 126": 1.8580942005442591,
+    "from 51": 0.3245528066653625,
+    "from 57": 0.5378908300595249,
+    "from 64": 0.43774304427572225,
+    "from 72": 0.5176782818342777,
+    "from 85": 0.6146868621349962,
+    "under 51": 0.2157355118331131
+   },
+   "VehAge": {
+    "from 1": 1.0,
+    "from 11": 0.9231339343007701,
+    "from 16": 0.7250119427609818,
+    "from 2": 1.056983934103797,
+    "from 5": 1.036204778146493,
+    "under 1": 1.022666454259789
+   },
+   "VehPower": {
+    "from 11": 1.0,
+    "from 5": 0.7762892793828094,
+    "from 6": 0.7862358204609408,
+    "from 7": 0.7807958487161295,
+    "from 8": 0.7967824568663128,
+    "from 9": 0.9091434380997903,
+    "under 5": 0.7474042742446563
+   },
+   "Density": {
+    "from 100": 1.0,
+    "from 1000": 1.1874468966105436,
+    "from 10000": 1.2708763633808369,
+    "from 300": 1.0898712820682437,
+    "from 3000": 1.229162965365373,
+    "from 50": 0.9168560182150813,
+    "under 50": 0.8765794591260682
+   },
+   "VehBrand": {
+    "B1": 1.0,
+    "B10": 1.0045302032437569,
+    "B11": 1.1516421057082942,
+    "B12": 0.752188701702995,
+    "B13": 1.0491154237260418,
+    "B14": 0.7665675163499132,
+    "B2": 0.9597840106073273,
+    "B3": 1.0198511056409725,
+    "B4": 0.9486148159710647,
+    "B5": 1.0993265081263102,
+    "B6": 1.0367561523512328
+   },
+   "VehGas": {
+    "Diesel": 1.0,
+    "Regular": 0.8532693621637781
+   },
+   "Region": {
+    "Alsace": 1.0,
+    "Aquitaine": 1.1424384781067762,
+    "Auvergne": 1.0094844857266176,
+    "Basse-Normandie": 1.0538965628656363,
+    "Bourgogne": 1.0541442137067105,
+    "Bretagne": 1.0778038277553248,
+    "Centre": 1.0368927428623498,
+    "Champagne-Ardenne": 0.9641130844093766,
+    "Corse": 1.2192796588768935,
+    "Franche-Comte": 0.9734915781622149,
+    "Haute-Normandie": 0.9906280098763343,
+    "Ile-de-France": 1.0509177236397438,
+    "Languedoc-Roussillon": 1.0245722880183412,
+    "Limousin": 1.509233684143331,
+    "Lorraine": 0.9814773333919736,
+    "Midi-Pyrenees": 0.8233089113321921,
+    "Nord-Pas-de-Calais": 1.0944338598420793,
+    "Pays-de-la-Loire": 1.0561779874788382,
+    "Picardie": 1.2800445067128865,
+    "Poitou-Charentes": 1.132412246167621,
+    "Provence-Alpes-Cotes-D'Azur": 1.1864889300171733,
+    "Rhone-Alpes": 1.2488238394293056
+   }
+  },
+  "size": {
+   "DrivAge": {
+    "from 21": 1.0,
+    "from 26": 0.95974615281343,
+    "from 31": 0.9746895448437298,
+    "from 41": 0.9367211302683197,
+    "from 51": 0.9388984599735819,
+    "from 61": 0.9320273978515673,
+    "from 71": 1.083684007476686,
+    "under 21": 1.0346602152572943
+   },
+   "BonusMalus": {
+    "from 100": 1.0,
+    "from 101": 0.9481268255489461,
+    "from 126": 0.9821441281468338,
+    "from 51": 0.8788753460301737,
+    "from 57": 0.89604440739233,
+    "from 64": 0.8945547358732707,
+    "from 72": 0.9902597386136439,
+    "from 85": 0.9384521499346594,
+    "under 51": 0.8911906638963341
+   },
+   "VehAge": {
+    "from 1": 1.0,
+    "from 11": 0.9027632169619862,
+    "from 16": 0.9160603865004302,
+    "from 2": 0.9591246874949185,
+    "from 5": 0.9105610295218457,
+    "under 1": 0.9365725875807421
+   },
+   "VehPower": {
+    "from 11": 1.0,
+    "from 5": 0.9231970279598413,
+    "from 6": 1.024769076468077,
+    "from 7": 1.014489234209382,
+    "from 8": 0.9775287444304265,
+    "from 9": 1.0638695732814862,
+    "under 5": 0.9537194942616003
+   },
+   "Density": {
+    "from 100": 1.0,
+    "from 1000": 1.0076268046298238,
+    "from 10000": 0.9417778389886318,
+    "from 300": 0.9998592279479375,
+    "from 3000": 1.0143540514940441,
+    "from 50": 1.00001021688669,
+    "under 50": 1.048214012476149
+   },
+   "VehBrand": {
+    "B1": 1.0,
+    "B10": 1.0008929571327598,
+    "B11": 0.997552324709444,
+    "B12": 0.9655641951507817,
+    "B13": 1.0121630956761096,
+    "B14": 0.9844957455807091,
+    "B2": 0.9855973301947517,
+    "B3": 0.9810728441815482,
+    "B4": 0.9942756781703437,
+    "B5": 0.9648280285035141,
+    "B6": 0.9462119588606542
+   },
+   "VehGas": {
+    "Diesel": 1.0,
+    "Regular": 1.0602620784856136
+   },
+   "Region": {
+    "Alsace": 1.0,
+    "Aquitaine": 1.02038475832165,
+    "Auvergne": 0.998401852518469,
+    "Basse-Normandie": 1.0048282195560692,
+    "Bourgogne": 1.0196660959143664,
+    "Bretagne": 1.0196555552766964,
+    "Centre": 1.0394666290208026,
+    "Champagne-Ardenne": 1.0033890305895163,
+    "Corse": 1.034714487770495,
+    "Franche-Comte": 1.013964893700951,
+    "Haute-Normandie": 0.9943346860074619,
+    "Ile-de-France": 0.9739900851003561,
+    "Languedoc-Roussillon": 1.0625281424487538,
+    "Limousin": 0.9985682313957223,
+    "Lorraine": 1.0200583671174381,
+    "Midi-Pyrenees": 0.9866155329171002,
+    "Nord-Pas-de-Calais": 1.0058905070516988,
+    "Pays-de-la-Loire": 0.9318034706980547,
+    "Picardie": 0.9971242959558538,
+    "Poitou-Charentes": 0.9954145275630784,
+    "Provence-Alpes-Cotes-D'Azur": 1.1054557508163476,
+    "Rhone-Alpes": 0.9934823256467571
+   }
+  }
+ },
+ "belgium": {
+  "full": {
+   "policies": 32604,
+   "columns that moved": {},
+   "highest shift": 0.001,
+   "result": {
+    "glm": {
+     "premiums over claims": 1.038,
+     "in tenths, cheapest first": [
+      0.893,
+      1.234,
+      1.053,
+      1.027,
+      1.209,
+      1.381,
+      1.179,
+      0.928,
+      0.986,
+      0.926
+     ],
+     "gini": 0.2881,
+     "deviance": 75.9149
+    },
+    "boosting": {
+     "premiums over claims": 1.0417,
+     "in tenths, cheapest first": [
+      1.439,
+      0.909,
+      1.111,
+      1.039,
+      1.092,
+      1.09,
+      1.286,
+      0.991,
+      0.982,
+      0.95
+     ],
+     "gini": 0.2827,
+     "deviance": 76.0797
+    }
+   },
+   "seconds": 3.3
+  },
+  "browser": {
+   "glm": {
+    "premiums over claims": 1.038,
+    "gini": 0.2881,
+    "deviance": 75.9149
+   },
+   "boosting": {
+    "premiums over claims": 1.0386,
+    "gini": 0.281,
+    "deviance": 76.0949
+   }
+  },
+  "size, MB": 0.58,
+  "groups": {
+   "under 26": {
+    "years": 1427,
+    "claims": 391,
+    "mean premium": 360.48,
+    "claims over premiums": {
+     "value": 1.0152,
+     "low": 0.8006,
+     "high": 1.2466
+    }
+   },
+   "26 to 40": {
+    "years": 9274,
+    "claims": 1508,
+    "mean premium": 220.78,
+    "claims over premiums": {
+     "value": 0.9106,
+     "low": 0.7672,
+     "high": 1.0638
+    }
+   },
+   "41 to 64": {
+    "years": 13673,
+    "claims": 1686,
+    "mean premium": 161.93,
+    "claims over premiums": {
+     "value": 0.93,
+     "low": 0.8162,
+     "high": 1.0511
+    }
+   },
+   "65 and older": {
+    "years": 4658,
+    "claims": 488,
+    "mean premium": 134.62,
+    "claims over premiums": {
+     "value": 1.1813,
+     "low": 0.8949,
+     "high": 1.5685
+    }
+   },
+   "women": {
+    "years": 7560,
+    "claims": 1122,
+    "mean premium": 196.95,
+    "claims over premiums": {
+     "value": 0.9503,
+     "low": 0.8045,
+     "high": 1.1021
+    }
+   },
+   "men": {
+    "years": 21471,
+    "claims": 2951,
+    "mean premium": 182.28,
+    "claims over premiums": {
+     "value": 0.9636,
+     "low": 0.8629,
+     "high": 1.0729
+    }
+   }
+  }
+ },
+ "browser, MB": 0.07
+}

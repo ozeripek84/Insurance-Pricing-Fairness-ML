@@ -1,0 +1,2709 @@
+{
+ "data": {
+  "france": {
+   "openml": {
+    "policies": 678013,
+    "claims": 36102,
+    "claims without an amount": 9658,
+    "policies with such claims": 9117
+   },
+   "policies": 677991,
+   "cars and drivers": 184120,
+   "rows that share car and driver": 0.9387,
+   "claims": 26444,
+   "test": {
+    "policies": 136733,
+    "cars and drivers": 36943,
+    "years": 72112,
+    "claims": 5451,
+    "euros": 9861122
+   }
+  },
+  "belgium": {
+   "policies": 163212,
+   "cars and drivers": 163212,
+   "rows that share car and driver": 0.0,
+   "claims": 20215,
+   "test": {
+    "policies": 32604,
+    "cars and drivers": 32604,
+    "years": 29031,
+    "claims": 4073,
+    "euros": 5186206
+   }
+  }
+ },
+ "ladder": {
+  "france": {
+   "flat": {
+    "number": {
+     "deviance": 0.48387
+    },
+    "size": {
+     "deviance": 1.3121
+    },
+    "premium": {
+     "deviance": 77.32926
+    },
+    "gini": {
+     "value": 0.0
+    }
+   },
+   "glm": {
+    "number": {
+     "deviance": 0.46115
+    },
+    "size": {
+     "deviance": 1.31445
+    },
+    "premium": {
+     "deviance": 73.39062
+    },
+    "gini": {
+     "value": 0.3145
+    }
+   },
+   "curves": {
+    "number": {
+     "deviance": 0.45987,
+     "against the GLM": {
+      "difference": -0.00128,
+      "low": -0.00186,
+      "high": -0.00065
+     }
+    },
+    "size": {
+     "deviance": 1.31565,
+     "against the GLM": {
+      "difference": 0.00121,
+      "low": -0.00704,
+      "high": 0.01032
+     }
+    },
+    "premium": {
+     "deviance": 73.11974,
+     "against the GLM": {
+      "difference": -0.27088,
+      "low": -0.59713,
+      "high": 0.08528
+     }
+    },
+    "gini": {
+     "value": 0.3226,
+     "against the GLM": {
+      "difference": 0.0081,
+      "low": -0.0101,
+      "high": 0.0251
+     }
+    }
+   },
+   "boosting": {
+    "number": {
+     "deviance": 0.45327,
+     "against the GLM": {
+      "difference": -0.00788,
+      "low": -0.00912,
+      "high": -0.00676
+     }
+    },
+    "size": {
+     "deviance": 1.30784,
+     "against the GLM": {
+      "difference": -0.0066,
+      "low": -0.01537,
+      "high": 0.00249
+     }
+    },
+    "premium": {
+     "deviance": 72.44647,
+     "against the GLM": {
+      "difference": -0.94415,
+      "low": -1.51105,
+      "high": -0.38238
+     }
+    },
+    "gini": {
+     "value": 0.3433,
+     "against the GLM": {
+      "difference": 0.0288,
+      "low": 0.0037,
+      "high": 0.0537
+     }
+    }
+   },
+   "boosting, one way": {
+    "number": {
+     "deviance": 0.4564,
+     "against the GLM": {
+      "difference": -0.00475,
+      "low": -0.00573,
+      "high": -0.00385
+     }
+    },
+    "size": {
+     "deviance": 1.30393,
+     "against the GLM": {
+      "difference": -0.01051,
+      "low": -0.01963,
+      "high": -0.00132
+     }
+    },
+    "premium": {
+     "deviance": 72.61859,
+     "against the GLM": {
+      "difference": -0.77203,
+      "low": -1.35013,
+      "high": -0.19237
+     }
+    },
+    "gini": {
+     "value": 0.3412,
+     "against the GLM": {
+      "difference": 0.0267,
+      "low": 0.0024,
+      "high": 0.0507
+     }
+    }
+   },
+   "glm + correction": {
+    "number": {
+     "deviance": 0.45684,
+     "against the GLM": {
+      "difference": -0.0043,
+      "low": -0.00492,
+      "high": -0.00375
+     }
+    },
+    "size": {
+     "deviance": 1.31411,
+     "against the GLM": {
+      "difference": -0.00033,
+      "low": -0.00208,
+      "high": 0.00136
+     }
+    },
+    "premium": {
+     "deviance": 72.64962,
+     "against the GLM": {
+      "difference": -0.74101,
+      "low": -0.99343,
+      "high": -0.52373
+     }
+    },
+    "gini": {
+     "value": 0.341,
+     "against the GLM": {
+      "difference": 0.0265,
+      "low": 0.0157,
+      "high": 0.0382
+     }
+    }
+   }
+  },
+  "belgium": {
+   "flat": {
+    "number": {
+     "deviance": 0.62386
+    },
+    "size": {
+     "deviance": 2.05876
+    },
+    "premium": {
+     "deviance": 79.36263
+    },
+    "gini": {
+     "value": 0.0
+    }
+   },
+   "glm": {
+    "number": {
+     "deviance": 0.60129
+    },
+    "size": {
+     "deviance": 2.03184
+    },
+    "premium": {
+     "deviance": 75.89264
+    },
+    "gini": {
+     "value": 0.2881
+    }
+   },
+   "curves": {
+    "number": {
+     "deviance": 0.59998,
+     "against the GLM": {
+      "difference": -0.00131,
+      "low": -0.00227,
+      "high": -0.00032
+     }
+    },
+    "size": {
+     "deviance": 2.03142,
+     "against the GLM": {
+      "difference": -0.00042,
+      "low": -0.01884,
+      "high": 0.01766
+     }
+    },
+    "premium": {
+     "deviance": 75.82431,
+     "against the GLM": {
+      "difference": -0.06833,
+      "low": -0.37829,
+      "high": 0.26538
+     }
+    },
+    "gini": {
+     "value": 0.2926,
+     "against the GLM": {
+      "difference": 0.0045,
+      "low": -0.0089,
+      "high": 0.0173
+     }
+    }
+   },
+   "boosting": {
+    "number": {
+     "deviance": 0.59956,
+     "against the GLM": {
+      "difference": -0.00173,
+      "low": -0.0028,
+      "high": -0.00063
+     }
+    },
+    "size": {
+     "deviance": 2.02698,
+     "against the GLM": {
+      "difference": -0.00486,
+      "low": -0.02517,
+      "high": 0.01653
+     }
+    },
+    "premium": {
+     "deviance": 76.07481,
+     "against the GLM": {
+      "difference": 0.18217,
+      "low": -0.16707,
+      "high": 0.54755
+     }
+    },
+    "gini": {
+     "value": 0.2837,
+     "against the GLM": {
+      "difference": -0.0044,
+      "low": -0.0186,
+      "high": 0.0087
+     }
+    }
+   },
+   "boosting, one way": {
+    "number": {
+     "deviance": 0.59958,
+     "against the GLM": {
+      "difference": -0.00171,
+      "low": -0.00275,
+      "high": -0.00058
+     }
+    },
+    "size": {
+     "deviance": 2.02147,
+     "against the GLM": {
+      "difference": -0.01037,
+      "low": -0.03025,
+      "high": 0.00879
+     }
+    },
+    "premium": {
+     "deviance": 76.04697,
+     "against the GLM": {
+      "difference": 0.15432,
+      "low": -0.14177,
+      "high": 0.47734
+     }
+    },
+    "gini": {
+     "value": 0.2832,
+     "against the GLM": {
+      "difference": -0.005,
+      "low": -0.018,
+      "high": 0.0068
+     }
+    }
+   },
+   "glm + correction": {
+    "number": {
+     "deviance": 0.59965,
+     "against the GLM": {
+      "difference": -0.00164,
+      "low": -0.00246,
+      "high": -0.0009
+     }
+    },
+    "size": {
+     "deviance": 2.03373,
+     "against the GLM": {
+      "difference": 0.0019,
+      "low": -0.00562,
+      "high": 0.01074
+     }
+    },
+    "premium": {
+     "deviance": 76.06034,
+     "against the GLM": {
+      "difference": 0.1677,
+      "low": -0.04529,
+      "high": 0.42774
+     }
+    },
+    "gini": {
+     "value": 0.2818,
+     "against the GLM": {
+      "difference": -0.0063,
+      "low": -0.0149,
+      "high": 0.0013
+     }
+    }
+   }
+  }
+ },
+ "balance": {
+  "france": {
+   "flat": {
+    "as it came": {
+     "total": {
+      "difference": -0.0001,
+      "low": -0.0838,
+      "high": 0.0905
+     },
+     "bands": [
+      0.8728,
+      1.1232,
+      1.0992,
+      1.3525,
+      0.7904,
+      0.9392,
+      0.8786,
+      1.2438,
+      0.9165,
+      1.0501
+     ],
+     "mean error of the bands": 0.1409,
+     "deviance": 77.3293,
+     "gini": 0.0016
+    },
+    "factor": {
+     "total": {
+      "difference": 0.0234,
+      "low": -0.0623,
+      "high": 0.1161
+     },
+     "bands": [
+      0.8933,
+      1.1496,
+      1.1251,
+      1.3843,
+      0.809,
+      0.9613,
+      0.8993,
+      1.2731,
+      0.9381,
+      1.0748
+     ],
+     "mean error of the bands": 0.1409,
+     "deviance": 77.3355,
+     "gini": 0.0016
+    },
+    "claims expected over claims seen": 0.9719
+   },
+   "glm": {
+    "as it came": {
+     "total": {
+      "difference": -0.0084,
+      "low": -0.0903,
+      "high": 0.082
+     },
+     "bands": [
+      1.1011,
+      0.8258,
+      1.1987,
+      1.0617,
+      0.9759,
+      0.9525,
+      1.0296,
+      0.9212,
+      1.0628,
+      0.9602
+     ],
+     "mean error of the bands": 0.0667,
+     "deviance": 73.3906,
+     "gini": 0.3145
+    },
+    "factor": {
+     "total": {
+      "difference": 0.0239,
+      "low": -0.0607,
+      "high": 0.1172
+     },
+     "bands": [
+      1.137,
+      0.8527,
+      1.2377,
+      1.0963,
+      1.0076,
+      0.9835,
+      1.0631,
+      0.9512,
+      1.0974,
+      0.9915
+     ],
+     "mean error of the bands": 0.0623,
+     "deviance": 73.3991,
+     "gini": 0.3145
+    },
+    "isotonic": {
+     "total": {
+      "difference": 0.0269,
+      "low": -0.0583,
+      "high": 0.1209
+     },
+     "bands": [
+      0.8885,
+      0.8813,
+      1.1129,
+      0.9868,
+      0.9212,
+      1.099,
+      0.9166,
+      1.0411,
+      0.9585,
+      1.1652
+     ],
+     "mean error of the bands": 0.0952,
+     "deviance": 73.4427,
+     "gini": 0.3141
+    },
+    "claims expected over claims seen": 0.9734
+   },
+   "curves": {
+    "as it came": {
+     "total": {
+      "difference": -0.007,
+      "low": -0.0898,
+      "high": 0.0837
+     },
+     "bands": [
+      1.5413,
+      0.6938,
+      1.1171,
+      1.0937,
+      0.9896,
+      1.1707,
+      1.0113,
+      0.8723,
+      0.9923,
+      0.9831
+     ],
+     "mean error of the bands": 0.0856,
+     "deviance": 73.1197,
+     "gini": 0.3226
+    },
+    "factor": {
+     "total": {
+      "difference": 0.0235,
+      "low": -0.0618,
+      "high": 0.117
+     },
+     "bands": [
+      1.5887,
+      0.7151,
+      1.1514,
+      1.1273,
+      1.02,
+      1.2066,
+      1.0424,
+      0.8991,
+      1.0228,
+      1.0133
+     ],
+     "mean error of the bands": 0.093,
+     "deviance": 73.1307,
+     "gini": 0.3226
+    },
+    "isotonic": {
+     "total": {
+      "difference": 0.0268,
+      "low": -0.0583,
+      "high": 0.1202
+     },
+     "bands": [
+      0.9961,
+      0.8029,
+      0.9889,
+      1.0292,
+      1.1541,
+      0.9586,
+      1.1536,
+      0.9193,
+      0.8926,
+      1.1704
+     ],
+     "mean error of the bands": 0.113,
+     "deviance": 73.3343,
+     "gini": 0.3196
+    },
+    "claims expected over claims seen": 0.9723
+   },
+   "boosting": {
+    "as it came": {
+     "total": {
+      "difference": -0.0196,
+      "low": -0.101,
+      "high": 0.0702
+     },
+     "bands": [
+      1.0291,
+      1.0183,
+      1.1408,
+      1.06,
+      0.9449,
+      0.9462,
+      0.9234,
+      0.7857,
+      1.2223,
+      0.9563
+     ],
+     "mean error of the bands": 0.0962,
+     "deviance": 72.5197,
+     "gini": 0.3414
+    },
+    "factor": {
+     "total": {
+      "difference": 0.0253,
+      "low": -0.0599,
+      "high": 0.1192
+     },
+     "bands": [
+      1.0763,
+      1.0649,
+      1.1931,
+      1.1085,
+      0.9882,
+      0.9896,
+      0.9657,
+      0.8216,
+      1.2783,
+      1.0001
+     ],
+     "mean error of the bands": 0.0836,
+     "deviance": 72.5296,
+     "gini": 0.3414
+    },
+    "isotonic": {
+     "total": {
+      "difference": 0.0256,
+      "low": -0.0595,
+      "high": 0.1199
+     },
+     "bands": [
+      0.7618,
+      1.0373,
+      1.1374,
+      0.9389,
+      1.1393,
+      0.9761,
+      1.0624,
+      0.7829,
+      1.2334,
+      1.0682
+     ],
+     "mean error of the bands": 0.1177,
+     "deviance": 72.6962,
+     "gini": 0.3356
+    },
+    "claims expected over claims seen": 0.9737
+   },
+   "boosting, one way": {
+    "as it came": {
+     "total": {
+      "difference": -0.0162,
+      "low": -0.098,
+      "high": 0.0745
+     },
+     "bands": [
+      0.8269,
+      1.1276,
+      1.1565,
+      1.131,
+      0.9198,
+      0.8892,
+      1.1052,
+      0.7539,
+      1.0954,
+      1.0043
+     ],
+     "mean error of the bands": 0.102,
+     "deviance": 72.6752,
+     "gini": 0.3392
+    },
+    "factor": {
+     "total": {
+      "difference": 0.0244,
+      "low": -0.0608,
+      "high": 0.1188
+     },
+     "bands": [
+      0.861,
+      1.1741,
+      1.2042,
+      1.1777,
+      0.9577,
+      0.9259,
+      1.1507,
+      0.785,
+      1.1405,
+      1.0457
+     ],
+     "mean error of the bands": 0.1182,
+     "deviance": 72.6799,
+     "gini": 0.3392
+    },
+    "isotonic": {
+     "total": {
+      "difference": 0.0261,
+      "low": -0.0589,
+      "high": 0.1209
+     },
+     "bands": [
+      0.7163,
+      1.0235,
+      1.252,
+      1.01,
+      1.1137,
+      0.8905,
+      1.1206,
+      0.847,
+      1.089,
+      1.0953
+     ],
+     "mean error of the bands": 0.1131,
+     "deviance": 72.801,
+     "gini": 0.3359
+    },
+    "claims expected over claims seen": 0.9736
+   },
+   "glm + correction": {
+    "as it came": {
+     "total": {
+      "difference": -0.0107,
+      "low": -0.0925,
+      "high": 0.0795
+     },
+     "bands": [
+      1.4053,
+      0.7346,
+      1.1115,
+      1.3684,
+      1.0594,
+      1.0355,
+      0.9404,
+      0.7649,
+      1.1053,
+      0.9698
+     ],
+     "mean error of the bands": 0.1224,
+     "deviance": 72.5872,
+     "gini": 0.3436
+    },
+    "factor": {
+     "total": {
+      "difference": 0.0247,
+      "low": -0.0601,
+      "high": 0.1181
+     },
+     "bands": [
+      1.4556,
+      0.7609,
+      1.1512,
+      1.4173,
+      1.0972,
+      1.0726,
+      0.9741,
+      0.7922,
+      1.1449,
+      1.0045
+     ],
+     "mean error of the bands": 0.1226,
+     "deviance": 72.6024,
+     "gini": 0.3436
+    },
+    "isotonic": {
+     "total": {
+      "difference": 0.0259,
+      "low": -0.0594,
+      "high": 0.119
+     },
+     "bands": [
+      1.3358,
+      0.6856,
+      0.9619,
+      1.092,
+      1.0154,
+      0.9229,
+      1.0915,
+      0.8327,
+      1.1468,
+      1.1209
+     ],
+     "mean error of the bands": 0.1303,
+     "deviance": 72.8236,
+     "gini": 0.3364
+    },
+    "claims expected over claims seen": 0.9738
+   },
+   "money above 100,000 a claim": 0.2898
+  },
+  "belgium": {
+   "flat": {
+    "as it came": {
+     "total": {
+      "difference": 0.0207,
+      "low": -0.0654,
+      "high": 0.1139
+     },
+     "bands": [
+      0.9121,
+      0.9946,
+      1.1957,
+      0.8436,
+      1.0296,
+      0.9172,
+      1.4881,
+      1.1577,
+      0.9738,
+      0.9533
+     ],
+     "mean error of the bands": 0.1133,
+     "deviance": 79.3626,
+     "gini": -0.0152
+    },
+    "factor": {
+     "total": {
+      "difference": 0.0385,
+      "low": -0.0491,
+      "high": 0.1334
+     },
+     "bands": [
+      0.928,
+      1.012,
+      1.2166,
+      0.8583,
+      1.0475,
+      0.9332,
+      1.514,
+      1.1779,
+      0.9908,
+      0.9699
+     ],
+     "mean error of the bands": 0.1122,
+     "deviance": 79.3761,
+     "gini": -0.0152
+    },
+    "claims expected over claims seen": 0.985
+   },
+   "glm": {
+    "as it came": {
+     "total": {
+      "difference": 0.0149,
+      "low": -0.0705,
+      "high": 0.1092
+     },
+     "bands": [
+      0.8735,
+      1.2062,
+      1.0293,
+      1.0045,
+      1.1824,
+      1.3502,
+      1.1523,
+      0.9074,
+      0.9637,
+      0.9057
+     ],
+     "mean error of the bands": 0.1102,
+     "deviance": 75.8926,
+     "gini": 0.2881
+    },
+    "factor": {
+     "total": {
+      "difference": 0.038,
+      "low": -0.0494,
+      "high": 0.1345
+     },
+     "bands": [
+      0.8933,
+      1.2336,
+      1.0528,
+      1.0274,
+      1.2093,
+      1.3809,
+      1.1785,
+      0.928,
+      0.9856,
+      0.9263
+     ],
+     "mean error of the bands": 0.1088,
+     "deviance": 75.9149,
+     "gini": 0.2881
+    },
+    "isotonic": {
+     "total": {
+      "difference": 0.0401,
+      "low": -0.0477,
+      "high": 0.1362
+     },
+     "bands": [
+      0.7409,
+      0.9038,
+      1.0861,
+      0.8622,
+      1.1047,
+      1.3981,
+      1.3652,
+      0.9015,
+      1.1624,
+      0.956
+     ],
+     "mean error of the bands": 0.1523,
+     "deviance": 76.4337,
+     "gini": 0.2772
+    },
+    "claims expected over claims seen": 0.983
+   },
+   "curves": {
+    "as it came": {
+     "total": {
+      "difference": 0.0117,
+      "low": -0.0725,
+      "high": 0.1059
+     },
+     "bands": [
+      0.9675,
+      1.1377,
+      1.069,
+      0.9809,
+      1.1281,
+      1.2632,
+      1.1445,
+      1.0374,
+      0.8676,
+      0.9156
+     ],
+     "mean error of the bands": 0.1032,
+     "deviance": 75.8243,
+     "gini": 0.2926
+    },
+    "factor": {
+     "total": {
+      "difference": 0.0411,
+      "low": -0.0455,
+      "high": 0.138
+     },
+     "bands": [
+      0.9957,
+      1.1708,
+      1.1001,
+      1.0094,
+      1.1609,
+      1.3,
+      1.1778,
+      1.0676,
+      0.8928,
+      0.9422
+     ],
+     "mean error of the bands": 0.1057,
+     "deviance": 75.854,
+     "gini": 0.2926
+    },
+    "isotonic": {
+     "total": {
+      "difference": 0.0428,
+      "low": -0.0442,
+      "high": 0.1397
+     },
+     "bands": [
+      0.846,
+      1.121,
+      0.7886,
+      0.6872,
+      1.0602,
+      1.2236,
+      1.6498,
+      1.0969,
+      1.0169,
+      0.9893
+     ],
+     "mean error of the bands": 0.1478,
+     "deviance": 76.3348,
+     "gini": 0.2812
+    },
+    "claims expected over claims seen": 0.983
+   },
+   "boosting": {
+    "as it came": {
+     "total": {
+      "difference": -0.0225,
+      "low": -0.104,
+      "high": 0.0673
+     },
+     "bands": [
+      1.3939,
+      0.8368,
+      1.0363,
+      1.0735,
+      1.0485,
+      1.1103,
+      1.0032,
+      0.9846,
+      0.8648,
+      0.9086
+     ],
+     "mean error of the bands": 0.0897,
+     "deviance": 76.0569,
+     "gini": 0.2841
+    },
+    "factor": {
+     "total": {
+      "difference": 0.0414,
+      "low": -0.0455,
+      "high": 0.137
+     },
+     "bands": [
+      1.4849,
+      0.8915,
+      1.104,
+      1.1437,
+      1.117,
+      1.1828,
+      1.0687,
+      1.049,
+      0.9214,
+      0.968
+     ],
+     "mean error of the bands": 0.0968,
+     "deviance": 76.0944,
+     "gini": 0.2841
+    },
+    "isotonic": {
+     "total": {
+      "difference": 0.0456,
+      "low": -0.0413,
+      "high": 0.1404
+     },
+     "bands": [
+      1.0671,
+      0.847,
+      0.8686,
+      0.9176,
+      0.8755,
+      1.0153,
+      1.1554,
+      1.0564,
+      1.0542,
+      1.2275
+     ],
+     "mean error of the bands": 0.1133,
+     "deviance": 76.337,
+     "gini": 0.2647
+    },
+    "claims expected over claims seen": 0.9829
+   },
+   "boosting, one way": {
+    "as it came": {
+     "total": {
+      "difference": -0.019,
+      "low": -0.1008,
+      "high": 0.0713
+     },
+     "bands": [
+      1.3549,
+      0.8557,
+      1.0461,
+      0.9785,
+      1.0284,
+      1.0265,
+      1.2111,
+      0.9332,
+      0.9252,
+      0.8947
+     ],
+     "mean error of the bands": 0.0932,
+     "deviance": 76.0459,
+     "gini": 0.2827
+    },
+    "factor": {
+     "total": {
+      "difference": 0.0417,
+      "low": -0.0451,
+      "high": 0.1377
+     },
+     "bands": [
+      1.4388,
+      0.9087,
+      1.1109,
+      1.0391,
+      1.0921,
+      1.09,
+      1.2861,
+      0.991,
+      0.9825,
+      0.9501
+     ],
+     "mean error of the bands": 0.0852,
+     "deviance": 76.0797,
+     "gini": 0.2827
+    },
+    "isotonic": {
+     "total": {
+      "difference": 0.0443,
+      "low": -0.0434,
+      "high": 0.1399
+     },
+     "bands": [
+      1.0168,
+      0.7653,
+      0.9176,
+      1.0085,
+      0.8655,
+      1.017,
+      1.4919,
+      1.0882,
+      0.9114,
+      1.1897
+     ],
+     "mean error of the bands": 0.141,
+     "deviance": 76.5578,
+     "gini": 0.262
+    },
+    "claims expected over claims seen": 0.9829
+   },
+   "glm + correction": {
+    "as it came": {
+     "total": {
+      "difference": -0.016,
+      "low": -0.0991,
+      "high": 0.0754
+     },
+     "bands": [
+      0.8647,
+      1.0752,
+      1.0917,
+      0.9349,
+      1.0908,
+      1.0685,
+      0.9983,
+      1.1565,
+      0.8268,
+      0.9516
+     ],
+     "mean error of the bands": 0.0912,
+     "deviance": 76.114,
+     "gini": 0.2801
+    },
+    "factor": {
+     "total": {
+      "difference": 0.0391,
+      "low": -0.0487,
+      "high": 0.1356
+     },
+     "bands": [
+      0.913,
+      1.1353,
+      1.1527,
+      0.9872,
+      1.1518,
+      1.1283,
+      1.0541,
+      1.2212,
+      0.8731,
+      1.0048
+     ],
+     "mean error of the bands": 0.0948,
+     "deviance": 76.1375,
+     "gini": 0.2801
+    },
+    "isotonic": {
+     "total": {
+      "difference": 0.0405,
+      "low": -0.047,
+      "high": 0.1372
+     },
+     "bands": [
+      0.8117,
+      0.9208,
+      1.0375,
+      0.6985,
+      1.1675,
+      1.4128,
+      1.1509,
+      1.1475,
+      0.9992,
+      1.0197
+     ],
+     "mean error of the bands": 0.1223,
+     "deviance": 76.6605,
+     "gini": 0.271
+    },
+    "claims expected over claims seen": 0.9827
+   },
+   "money above 100,000 a claim": 0.0
+  }
+ },
+ "market": {
+  "france": {
+   "curves against glm": {
+    "0%": {
+     "first": {
+      "share of the years": 0.4969,
+      "claims over premiums": 0.9284,
+      "result": {
+       "difference": 4.65,
+       "low": -3.17,
+       "high": 11.58
+      }
+     },
+     "second": {
+      "share of the years": 0.5031,
+      "claims over premiums": 1.1511,
+      "result": {
+       "difference": -10.04,
+       "low": -20.57,
+       "high": -0.84
+      }
+     }
+    },
+    "5%": {
+     "first": {
+      "share of the years": 0.5032,
+      "claims over premiums": 0.9779,
+      "result": {
+       "difference": 1.46,
+       "low": -7.38,
+       "high": 8.63
+      }
+     },
+     "second": {
+      "share of the years": 0.4968,
+      "claims over premiums": 1.0959,
+      "result": {
+       "difference": -6.33,
+       "low": -14.91,
+       "high": 1.2
+      }
+     }
+    },
+    "10%": {
+     "first": {
+      "share of the years": 0.5122,
+      "claims over premiums": 0.986,
+      "result": {
+       "difference": 0.94,
+       "low": -7.4,
+       "high": 8.23
+      }
+     },
+     "second": {
+      "share of the years": 0.4878,
+      "claims over premiums": 1.0677,
+      "result": {
+       "difference": -4.47,
+       "low": -11.86,
+       "high": 2.06
+      }
+     }
+    }
+   },
+   "boosting against glm": {
+    "0%": {
+     "first": {
+      "share of the years": 0.5713,
+      "claims over premiums": 0.9645,
+      "result": {
+       "difference": 2.34,
+       "low": -6.5,
+       "high": 10.6
+      }
+     },
+     "second": {
+      "share of the years": 0.4287,
+      "claims over premiums": 1.2538,
+      "result": {
+       "difference": -14.82,
+       "low": -23.7,
+       "high": -7.27
+      }
+     }
+    },
+    "5%": {
+     "first": {
+      "share of the years": 0.5652,
+      "claims over premiums": 0.9653,
+      "result": {
+       "difference": 2.28,
+       "low": -6.76,
+       "high": 10.49
+      }
+     },
+     "second": {
+      "share of the years": 0.4348,
+      "claims over premiums": 1.2453,
+      "result": {
+       "difference": -14.49,
+       "low": -23.24,
+       "high": -7.11
+      }
+     }
+    },
+    "10%": {
+     "first": {
+      "share of the years": 0.5515,
+      "claims over premiums": 0.9628,
+      "result": {
+       "difference": 2.41,
+       "low": -6.57,
+       "high": 10.48
+      }
+     },
+     "second": {
+      "share of the years": 0.4485,
+      "claims over premiums": 1.2272,
+      "result": {
+       "difference": -13.77,
+       "low": -22.16,
+       "high": -6.67
+      }
+     }
+    }
+   },
+   "glm + correction against glm": {
+    "0%": {
+     "first": {
+      "share of the years": 0.5663,
+      "claims over premiums": 0.7984,
+      "result": {
+       "difference": 13.82,
+       "low": 6.67,
+       "high": 19.88
+      }
+     },
+     "second": {
+      "share of the years": 0.4337,
+      "claims over premiums": 1.2826,
+      "result": {
+       "difference": -18.07,
+       "low": -29.23,
+       "high": -8.6
+      }
+     }
+    },
+    "5%": {
+     "first": {
+      "share of the years": 0.5489,
+      "claims over premiums": 0.8337,
+      "result": {
+       "difference": 11.29,
+       "low": 4.34,
+       "high": 17.26
+      }
+     },
+     "second": {
+      "share of the years": 0.4511,
+      "claims over premiums": 1.2279,
+      "result": {
+       "difference": -14.88,
+       "low": -24.63,
+       "high": -6.48
+      }
+     }
+    },
+    "10%": {
+     "first": {
+      "share of the years": 0.5238,
+      "claims over premiums": 0.8656,
+      "result": {
+       "difference": 9.09,
+       "low": 2.35,
+       "high": 14.8
+      }
+     },
+     "second": {
+      "share of the years": 0.4762,
+      "claims over premiums": 1.1665,
+      "result": {
+       "difference": -11.16,
+       "low": -20.32,
+       "high": -3.24
+      }
+     }
+    }
+   },
+   "two GLMs": {
+    "0%": {
+     "first": {
+      "share of the years": 0.5442,
+      "claims over premiums": 1.0407,
+      "result": {
+       "difference": -2.65,
+       "low": -10.82,
+       "high": 4.76
+      }
+     },
+     "second": {
+      "share of the years": 0.4558,
+      "claims over premiums": 1.1061,
+      "result": {
+       "difference": -6.62,
+       "low": -16.02,
+       "high": 2.08
+      }
+     }
+    },
+    "5%": {
+     "first": {
+      "share of the years": 0.5426,
+      "claims over premiums": 1.0766,
+      "result": {
+       "difference": -4.97,
+       "low": -13.31,
+       "high": 3.01
+      }
+     },
+     "second": {
+      "share of the years": 0.4574,
+      "claims over premiums": 1.0634,
+      "result": {
+       "difference": -3.98,
+       "low": -12.52,
+       "high": 3.79
+      }
+     }
+    },
+    "10%": {
+     "first": {
+      "share of the years": 0.5394,
+      "claims over premiums": 1.0598,
+      "result": {
+       "difference": -3.9,
+       "low": -11.83,
+       "high": 3.86
+      }
+     },
+     "second": {
+      "share of the years": 0.4606,
+      "claims over premiums": 1.064,
+      "result": {
+       "difference": -4.07,
+       "low": -12.42,
+       "high": 3.24
+      }
+     }
+    }
+   },
+   "double lift": [
+    {
+     "ratio": 0.626,
+     "boosting": 122.018,
+     "glm": 199.823,
+     "seen": 121.602,
+     "seen, low": 84.23,
+     "seen, high": 168.604
+    },
+    {
+     "ratio": 0.771,
+     "boosting": 110.084,
+     "glm": 143.093,
+     "seen": 101.814,
+     "seen, low": 75.65,
+     "seen, high": 137.066
+    },
+    {
+     "ratio": 0.833,
+     "boosting": 107.765,
+     "glm": 129.365,
+     "seen": 119.037,
+     "seen, low": 75.831,
+     "seen, high": 172.549
+    },
+    {
+     "ratio": 0.884,
+     "boosting": 111.328,
+     "glm": 126.002,
+     "seen": 112.889,
+     "seen, low": 79.858,
+     "seen, high": 158.567
+    },
+    {
+     "ratio": 0.933,
+     "boosting": 118.45,
+     "glm": 126.967,
+     "seen": 113.651,
+     "seen, low": 87.562,
+     "seen, high": 147.721
+    },
+    {
+     "ratio": 0.988,
+     "boosting": 126.444,
+     "glm": 127.991,
+     "seen": 104.746,
+     "seen, low": 84.841,
+     "seen, high": 128.784
+    },
+    {
+     "ratio": 1.056,
+     "boosting": 139.951,
+     "glm": 132.591,
+     "seen": 106.105,
+     "seen, low": 87.884,
+     "seen, high": 125.342
+    },
+    {
+     "ratio": 1.141,
+     "boosting": 148.779,
+     "glm": 130.392,
+     "seen": 131.254,
+     "seen, low": 110.494,
+     "seen, high": 156.262
+    },
+    {
+     "ratio": 1.257,
+     "boosting": 164.451,
+     "glm": 130.741,
+     "seen": 212.883,
+     "seen, low": 164.41,
+     "seen, high": 277.084
+    },
+    {
+     "ratio": 1.612,
+     "boosting": 252.799,
+     "glm": 153.182,
+     "seen": 243.482,
+     "seen, low": 204.822,
+     "seen, high": 298.36
+    }
+   ],
+   "mean premium": 140.01
+  },
+  "belgium": {
+   "curves against glm": {
+    "0%": {
+     "first": {
+      "share of the years": 0.4575,
+      "claims over premiums": 0.9857,
+      "result": {
+       "difference": 1.16,
+       "low": -9.97,
+       "high": 11.07
+      }
+     },
+     "second": {
+      "share of the years": 0.5425,
+      "claims over premiums": 1.0499,
+      "result": {
+       "difference": -4.67,
+       "low": -17.51,
+       "high": 7.85
+      }
+     }
+    },
+    "5%": {
+     "first": {
+      "share of the years": 0.4646,
+      "claims over premiums": 1.029,
+      "result": {
+       "difference": -2.4,
+       "low": -13.68,
+       "high": 7.6
+      }
+     },
+     "second": {
+      "share of the years": 0.5354,
+      "claims over premiums": 1.0047,
+      "result": {
+       "difference": -0.44,
+       "low": -11.23,
+       "high": 10.14
+      }
+     }
+    },
+    "10%": {
+     "first": {
+      "share of the years": 0.4831,
+      "claims over premiums": 1.0104,
+      "result": {
+       "difference": -0.9,
+       "low": -12.25,
+       "high": 8.22
+      }
+     },
+     "second": {
+      "share of the years": 0.5169,
+      "claims over premiums": 1.0003,
+      "result": {
+       "difference": -0.03,
+       "low": -8.88,
+       "high": 8.81
+      }
+     }
+    }
+   },
+   "boosting against glm": {
+    "0%": {
+     "first": {
+      "share of the years": 0.459,
+      "claims over premiums": 1.1122,
+      "result": {
+       "difference": -9.31,
+       "low": -22.35,
+       "high": 1.34
+      }
+     },
+     "second": {
+      "share of the years": 0.541,
+      "claims over premiums": 0.9574,
+      "result": {
+       "difference": 3.84,
+       "low": -7.52,
+       "high": 14.08
+      }
+     }
+    },
+    "5%": {
+     "first": {
+      "share of the years": 0.462,
+      "claims over premiums": 1.1071,
+      "result": {
+       "difference": -8.97,
+       "low": -20.86,
+       "high": 1.14
+      }
+     },
+     "second": {
+      "share of the years": 0.538,
+      "claims over premiums": 0.9548,
+      "result": {
+       "difference": 4.07,
+       "low": -6.44,
+       "high": 13.77
+      }
+     }
+    },
+    "10%": {
+     "first": {
+      "share of the years": 0.4698,
+      "claims over premiums": 1.0569,
+      "result": {
+       "difference": -4.87,
+       "low": -14.86,
+       "high": 3.88
+      }
+     },
+     "second": {
+      "share of the years": 0.5302,
+      "claims over premiums": 0.9822,
+      "result": {
+       "difference": 1.6,
+       "low": -9.89,
+       "high": 11.46
+      }
+     }
+    }
+   },
+   "glm + correction against glm": {
+    "0%": {
+     "first": {
+      "share of the years": 0.5216,
+      "claims over premiums": 1.087,
+      "result": {
+       "difference": -7.82,
+       "low": -20.43,
+       "high": 3.62
+      }
+     },
+     "second": {
+      "share of the years": 0.4784,
+      "claims over premiums": 0.9087,
+      "result": {
+       "difference": 8.14,
+       "low": -2.51,
+       "high": 17.17
+      }
+     }
+    },
+    "5%": {
+     "first": {
+      "share of the years": 0.519,
+      "claims over premiums": 1.0549,
+      "result": {
+       "difference": -4.98,
+       "low": -17.15,
+       "high": 6.26
+      }
+     },
+     "second": {
+      "share of the years": 0.481,
+      "claims over premiums": 0.9295,
+      "result": {
+       "difference": 6.28,
+       "low": -2.91,
+       "high": 13.85
+      }
+     }
+    },
+    "10%": {
+     "first": {
+      "share of the years": 0.5056,
+      "claims over premiums": 1.0075,
+      "result": {
+       "difference": -0.68,
+       "low": -10.62,
+       "high": 8.33
+      }
+     },
+     "second": {
+      "share of the years": 0.4944,
+      "claims over premiums": 0.9527,
+      "result": {
+       "difference": 4.34,
+       "low": -3.53,
+       "high": 11.74
+      }
+     }
+    }
+   },
+   "two GLMs": {
+    "0%": {
+     "first": {
+      "share of the years": 0.5198,
+      "claims over premiums": 1.1343,
+      "result": {
+       "difference": -10.59,
+       "low": -23.2,
+       "high": -0.01
+      }
+     },
+     "second": {
+      "share of the years": 0.4802,
+      "claims over premiums": 1.1035,
+      "result": {
+       "difference": -8.36,
+       "low": -19.73,
+       "high": 1.89
+      }
+     }
+    },
+    "5%": {
+     "first": {
+      "share of the years": 0.5216,
+      "claims over premiums": 1.1206,
+      "result": {
+       "difference": -9.57,
+       "low": -20.97,
+       "high": 0.71
+      }
+     },
+     "second": {
+      "share of the years": 0.4784,
+      "claims over premiums": 1.113,
+      "result": {
+       "difference": -9.11,
+       "low": -20.42,
+       "high": 0.78
+      }
+     }
+    },
+    "10%": {
+     "first": {
+      "share of the years": 0.5213,
+      "claims over premiums": 1.1009,
+      "result": {
+       "difference": -8.03,
+       "low": -16.89,
+       "high": 0.67
+      }
+     },
+     "second": {
+      "share of the years": 0.4787,
+      "claims over premiums": 1.1212,
+      "result": {
+       "difference": -9.84,
+       "low": -21.05,
+       "high": -0.3
+      }
+     }
+    }
+   },
+   "double lift": [
+    {
+     "ratio": 0.756,
+     "boosting": 191.163,
+     "glm": 255.644,
+     "seen": 210.664,
+     "seen, low": 165.489,
+     "seen, high": 266.103
+    },
+    {
+     "ratio": 0.854,
+     "boosting": 179.236,
+     "glm": 209.93,
+     "seen": 167.064,
+     "seen, low": 127.334,
+     "seen, high": 221.401
+    },
+    {
+     "ratio": 0.91,
+     "boosting": 175.086,
+     "glm": 192.559,
+     "seen": 234.061,
+     "seen, low": 179.333,
+     "seen, high": 291.949
+    },
+    {
+     "ratio": 0.954,
+     "boosting": 177.924,
+     "glm": 186.461,
+     "seen": 201.214,
+     "seen, low": 141.933,
+     "seen, high": 278.478
+    },
+    {
+     "ratio": 0.996,
+     "boosting": 180.772,
+     "glm": 181.505,
+     "seen": 187.628,
+     "seen, low": 150.136,
+     "seen, high": 229.588
+    },
+    {
+     "ratio": 1.038,
+     "boosting": 181.302,
+     "glm": 174.732,
+     "seen": 172.348,
+     "seen, low": 131.539,
+     "seen, high": 225.707
+    },
+    {
+     "ratio": 1.082,
+     "boosting": 184.789,
+     "glm": 170.838,
+     "seen": 161.926,
+     "seen, low": 130.007,
+     "seen, high": 202.215
+    },
+    {
+     "ratio": 1.134,
+     "boosting": 190.587,
+     "glm": 168.096,
+     "seen": 127.883,
+     "seen, low": 98.542,
+     "seen, high": 161.187
+    },
+    {
+     "ratio": 1.203,
+     "boosting": 197.711,
+     "glm": 164.475,
+     "seen": 184.271,
+     "seen, low": 134.861,
+     "seen, high": 246.296
+    },
+    {
+     "ratio": 1.351,
+     "boosting": 201.819,
+     "glm": 150.076,
+     "seen": 139.417,
+     "seen, low": 98.499,
+     "seen, high": 197.409
+    }
+   ],
+   "mean premium": 185.43
+  }
+ },
+ "fairness": {
+  "france": {
+   "groups": [
+    "no",
+    "yes"
+   ],
+   "years": {
+    "no": 0.8701,
+    "yes": 0.1299
+   },
+   "claims a year, euros": {
+    "no": 138.2,
+    "yes": 126.99
+   },
+   "other columns give it away, AUC": {
+    "trees": 0.7477,
+    "logistic": 0.7314
+   },
+   "glm": {
+    "with the feature": {
+     "mean premium": {
+      "no": 142.44,
+      "yes": 124.25
+     },
+     "gap": -0.1277,
+     "claims over premiums": {
+      "no": {
+       "value": 0.9703,
+       "low": 0.8849,
+       "high": 1.0702
+      },
+      "yes": {
+       "value": 1.022,
+       "low": 0.7534,
+       "high": 1.352
+      }
+     },
+     "gini": 0.2929,
+     "deviance": 73.9913,
+     "deviance, against without": {
+      "difference": -0.07599,
+      "low": -0.24996,
+      "high": 0.05856
+     },
+     "gini, against without": {
+      "difference": 0.004,
+      "low": -0.0042,
+      "high": 0.0143
+     }
+    },
+    "without the feature": {
+     "mean premium": {
+      "no": 145.26,
+      "yes": 105.66
+     },
+     "gap": -0.2727,
+     "claims over premiums": {
+      "no": {
+       "value": 0.9514,
+       "low": 0.8676,
+       "high": 1.0494
+      },
+      "yes": {
+       "value": 1.2019,
+       "low": 0.8859,
+       "high": 1.5902
+      }
+     },
+     "gini": 0.289,
+     "deviance": 74.0672
+    },
+    "discrimination-free": {
+     "mean premium": {
+      "no": 145.48,
+      "yes": 104.44
+     },
+     "gap": -0.2821,
+     "claims over premiums": {
+      "no": {
+       "value": 0.95,
+       "low": 0.8664,
+       "high": 1.0478
+      },
+      "yes": {
+       "value": 1.2159,
+       "low": 0.8963,
+       "high": 1.6085
+      }
+     },
+     "gini": 0.2897,
+     "deviance": 74.0502,
+     "deviance, against without": {
+      "difference": -0.01705,
+      "low": -0.04293,
+      "high": 0.01521
+     },
+     "gini, against without": {
+      "difference": 0.0007,
+      "low": -0.0002,
+      "high": 0.0016
+     }
+    },
+    "same mean for both": {
+     "mean premium": {
+      "no": 140.16,
+      "yes": 138.86
+     },
+     "gap": -0.0092,
+     "claims over premiums": {
+      "no": {
+       "value": 0.986,
+       "low": 0.8992,
+       "high": 1.0877
+      },
+      "yes": {
+       "value": 0.9145,
+       "low": 0.6741,
+       "high": 1.2099
+      }
+     },
+     "gini": 0.2913,
+     "deviance": 74.0251,
+     "deviance, against without": {
+      "difference": -0.0421,
+      "low": -0.33998,
+      "high": 0.17853
+     },
+     "gini, against without": {
+      "difference": 0.0024,
+      "low": -0.0112,
+      "high": 0.0202
+     }
+    },
+    "back door": {
+     "mean effect": {
+      "no": 0.00414,
+      "yes": 0.01465
+     },
+     "policies moved by over": {
+      "1%": 0.5957,
+      "2%": 0.2089,
+      "5%": 0.0
+     }
+    }
+   },
+   "boosting": {
+    "with the feature": {
+     "mean premium": {
+      "no": 142.24,
+      "yes": 124.87
+     },
+     "gap": -0.1221,
+     "claims over premiums": {
+      "no": {
+       "value": 0.9716,
+       "low": 0.8865,
+       "high": 1.0693
+      },
+      "yes": {
+       "value": 1.017,
+       "low": 0.7517,
+       "high": 1.3476
+      }
+     },
+     "gini": 0.325,
+     "deviance": 72.9514,
+     "deviance, against without": {
+      "difference": -0.0234,
+      "low": -0.21541,
+      "high": 0.13073
+     },
+     "gini, against without": {
+      "difference": -0.0013,
+      "low": -0.0077,
+      "high": 0.0051
+     }
+    },
+    "without the feature": {
+     "mean premium": {
+      "no": 144.18,
+      "yes": 111.29
+     },
+     "gap": -0.2281,
+     "claims over premiums": {
+      "no": {
+       "value": 0.9585,
+       "low": 0.8745,
+       "high": 1.0555
+      },
+      "yes": {
+       "value": 1.141,
+       "low": 0.8426,
+       "high": 1.5121
+      }
+     },
+     "gini": 0.3263,
+     "deviance": 72.9748
+    },
+    "discrimination-free": {
+     "mean premium": {
+      "no": 144.36,
+      "yes": 111.46
+     },
+     "gap": -0.2279,
+     "claims over premiums": {
+      "no": {
+       "value": 0.9574,
+       "low": 0.8733,
+       "high": 1.0536
+      },
+      "yes": {
+       "value": 1.1393,
+       "low": 0.8411,
+       "high": 1.5122
+      }
+     },
+     "gini": 0.3228,
+     "deviance": 72.9956,
+     "deviance, against without": {
+      "difference": 0.02082,
+      "low": -0.13183,
+      "high": 0.152
+     },
+     "gini, against without": {
+      "difference": -0.0036,
+      "low": -0.0091,
+      "high": 0.0022
+     }
+    },
+    "same mean for both": {
+     "mean premium": {
+      "no": 139.72,
+      "yes": 140.82
+     },
+     "gap": 0.0079,
+     "claims over premiums": {
+      "no": {
+       "value": 0.9892,
+       "low": 0.9024,
+       "high": 1.0892
+      },
+      "yes": {
+       "value": 0.9018,
+       "low": 0.6659,
+       "high": 1.1951
+      }
+     },
+     "gini": 0.3263,
+     "deviance": 72.9462,
+     "deviance, against without": {
+      "difference": -0.02864,
+      "low": -0.30308,
+      "high": 0.17262
+     },
+     "gini, against without": {
+      "difference": 0.0,
+      "low": -0.0104,
+      "high": 0.0138
+     }
+    },
+    "back door": {
+     "mean effect": {
+      "no": -0.00874,
+      "yes": -0.00647
+     },
+     "policies moved by over": {
+      "1%": 0.8592,
+      "2%": 0.7223,
+      "5%": 0.3707
+     }
+    }
+   },
+   "boosting trained twice, policies moved by over": {
+    "1%": 0.8765,
+    "2%": 0.7572,
+    "5%": 0.4518
+   }
+  },
+  "belgium": {
+   "groups": [
+    "female",
+    "male"
+   ],
+   "years": {
+    "female": 0.2604,
+    "male": 0.7396
+   },
+   "claims a year, euros": {
+    "female": 187.15,
+    "male": 175.65
+   },
+   "other columns give it away, AUC": {
+    "trees": 0.6854,
+    "logistic": 0.6734
+   },
+   "glm": {
+    "with the feature": {
+     "mean premium": {
+      "female": 200.7,
+      "male": 180.03
+     },
+     "gap": -0.103,
+     "claims over premiums": {
+      "female": {
+       "value": 0.9325,
+       "low": 0.789,
+       "high": 1.0813
+      },
+      "male": {
+       "value": 0.9757,
+       "low": 0.8737,
+       "high": 1.0857
+      }
+     },
+     "gini": 0.2884,
+     "deviance": 75.9176,
+     "deviance, against without": {
+      "difference": 0.00265,
+      "low": -0.02705,
+      "high": 0.03402
+     },
+     "gini, against without": {
+      "difference": 0.0003,
+      "low": -0.0011,
+      "high": 0.0016
+     }
+    },
+    "without the feature": {
+     "mean premium": {
+      "female": 196.53,
+      "male": 181.52
+     },
+     "gap": -0.0763,
+     "claims over premiums": {
+      "female": {
+       "value": 0.9523,
+       "low": 0.8058,
+       "high": 1.1042
+      },
+      "male": {
+       "value": 0.9677,
+       "low": 0.8665,
+       "high": 1.0767
+      }
+     },
+     "gini": 0.2881,
+     "deviance": 75.9149
+    },
+    "discrimination-free": {
+     "mean premium": {
+      "female": 196.19,
+      "male": 181.65
+     },
+     "gap": -0.0741,
+     "claims over premiums": {
+      "female": {
+       "value": 0.9539,
+       "low": 0.8071,
+       "high": 1.1061
+      },
+      "male": {
+       "value": 0.967,
+       "low": 0.8659,
+       "high": 1.076
+      }
+     },
+     "gini": 0.2882,
+     "deviance": 75.917,
+     "deviance, against without": {
+      "difference": 0.00207,
+      "low": -0.00656,
+      "high": 0.01011
+     },
+     "gini, against without": {
+      "difference": 0.0001,
+      "low": -0.0003,
+      "high": 0.0004
+     }
+    },
+    "same mean for both": {
+     "mean premium": {
+      "female": 184.76,
+      "male": 185.74
+     },
+     "gap": 0.0053,
+     "claims over premiums": {
+      "female": {
+       "value": 1.013,
+       "low": 0.8571,
+       "high": 1.1745
+      },
+      "male": {
+       "value": 0.9457,
+       "low": 0.8468,
+       "high": 1.0523
+      }
+     },
+     "gini": 0.2866,
+     "deviance": 75.9363,
+     "deviance, against without": {
+      "difference": 0.02138,
+      "low": -0.0609,
+      "high": 0.09638
+     },
+     "gini, against without": {
+      "difference": -0.0016,
+      "low": -0.0053,
+      "high": 0.0022
+     }
+    },
+    "back door": {
+     "mean effect": {
+      "female": 0.00125,
+      "male": -0.00116
+     },
+     "policies moved by over": {
+      "1%": 0.0027,
+      "2%": 0.0,
+      "5%": 0.0
+     }
+    }
+   },
+   "boosting": {
+    "with the feature": {
+     "mean premium": {
+      "female": 196.8,
+      "male": 182.22
+     },
+     "gap": -0.0741,
+     "claims over premiums": {
+      "female": {
+       "value": 0.951,
+       "low": 0.8051,
+       "high": 1.1007
+      },
+      "male": {
+       "value": 0.964,
+       "low": 0.8631,
+       "high": 1.0729
+      }
+     },
+     "gini": 0.2799,
+     "deviance": 76.1898,
+     "deviance, against without": {
+      "difference": 0.09544,
+      "low": -0.04497,
+      "high": 0.24884
+     },
+     "gini, against without": {
+      "difference": -0.0042,
+      "low": -0.0114,
+      "high": 0.0031
+     }
+    },
+    "without the feature": {
+     "mean premium": {
+      "female": 196.23,
+      "male": 182.45
+     },
+     "gap": -0.0702,
+     "claims over premiums": {
+      "female": {
+       "value": 0.9537,
+       "low": 0.8074,
+       "high": 1.1056
+      },
+      "male": {
+       "value": 0.9627,
+       "low": 0.8622,
+       "high": 1.0719
+      }
+     },
+     "gini": 0.2841,
+     "deviance": 76.0944
+    },
+    "discrimination-free": {
+     "mean premium": {
+      "female": 197.03,
+      "male": 182.12
+     },
+     "gap": -0.0757,
+     "claims over premiums": {
+      "female": {
+       "value": 0.9499,
+       "low": 0.804,
+       "high": 1.0998
+      },
+      "male": {
+       "value": 0.9645,
+       "low": 0.8637,
+       "high": 1.0734
+      }
+     },
+     "gini": 0.2782,
+     "deviance": 76.2438,
+     "deviance, against without": {
+      "difference": 0.14944,
+      "low": 0.00938,
+      "high": 0.31003
+     },
+     "gini, against without": {
+      "difference": -0.0059,
+      "low": -0.0132,
+      "high": 0.0011
+     }
+    },
+    "same mean for both": {
+     "mean premium": {
+      "female": 185.45,
+      "male": 186.31
+     },
+     "gap": 0.0047,
+     "claims over premiums": {
+      "female": {
+       "value": 1.0092,
+       "low": 0.8544,
+       "high": 1.1699
+      },
+      "male": {
+       "value": 0.9428,
+       "low": 0.8443,
+       "high": 1.0497
+      }
+     },
+     "gini": 0.2821,
+     "deviance": 76.1175,
+     "deviance, against without": {
+      "difference": 0.0231,
+      "low": -0.05103,
+      "high": 0.0935
+     },
+     "gini, against without": {
+      "difference": -0.002,
+      "low": -0.0059,
+      "high": 0.002
+     }
+    },
+    "back door": {
+     "mean effect": {
+      "female": -0.00474,
+      "male": 0.00077
+     },
+     "policies moved by over": {
+      "1%": 0.8856,
+      "2%": 0.7708,
+      "5%": 0.4628
+     }
+    }
+   },
+   "boosting trained twice, policies moved by over": {
+    "1%": 0.8482,
+    "2%": 0.708,
+    "5%": 0.3531
+   }
+  }
+ },
+ "regions": {
+  "france": {
+   "regions": [
+    {
+     "region": "Alsace",
+     "years": 208,
+     "claims": 18,
+     "column that differs most": "Density",
+     "PSI": 0.75,
+     "glm home": 0.9013,
+     "glm guest": 0.9029,
+     "boosting home": 0.8723,
+     "boosting guest": 0.8694
+    },
+    {
+     "region": "Aquitaine",
+     "years": 2877,
+     "claims": 239,
+     "column that differs most": "Density",
+     "PSI": 0.08,
+     "glm home": 0.8941,
+     "glm guest": 0.8918,
+     "boosting home": 0.9189,
+     "boosting guest": 0.9164
+    },
+    {
+     "region": "Auvergne",
+     "years": 490,
+     "claims": 30,
+     "column that differs most": "VehBrand",
+     "PSI": 0.652,
+     "glm home": 1.1062,
+     "glm guest": 1.1061,
+     "boosting home": 1.0929,
+     "boosting guest": 1.0871
+    },
+    {
+     "region": "Basse-Normandie",
+     "years": 1315,
+     "claims": 92,
+     "column that differs most": "Density",
+     "PSI": 0.399,
+     "glm home": 1.0633,
+     "glm guest": 1.0649,
+     "boosting home": 1.0227,
+     "boosting guest": 1.03
+    },
+    {
+     "region": "Bourgogne",
+     "years": 1041,
+     "claims": 77,
+     "column that differs most": "Density",
+     "PSI": 1.2,
+     "glm home": 0.9448,
+     "glm guest": 0.9449,
+     "boosting home": 0.9573,
+     "boosting guest": 0.9594
+    },
+    {
+     "region": "Bretagne",
+     "years": 5724,
+     "claims": 372,
+     "column that differs most": "Density",
+     "PSI": 1.152,
+     "glm home": 1.0777,
+     "glm guest": 1.0818,
+     "boosting home": 1.0713,
+     "boosting guest": 1.0743
+    },
+    {
+     "region": "Centre",
+     "years": 20601,
+     "claims": 1332,
+     "column that differs most": "Density",
+     "PSI": 1.389,
+     "glm home": 1.0139,
+     "glm guest": 1.0689,
+     "boosting home": 1.0007,
+     "boosting guest": 1.0447
+    },
+    {
+     "region": "Champagne-Ardenne",
+     "years": 229,
+     "claims": 17,
+     "column that differs most": "VehBrand",
+     "PSI": 0.758,
+     "glm home": 0.9171,
+     "glm guest": 0.9175,
+     "boosting home": 0.8771,
+     "boosting guest": 0.8814
+    },
+    {
+     "region": "Corse",
+     "years": 388,
+     "claims": 28,
+     "column that differs most": "Density",
+     "PSI": 2.179,
+     "glm home": 0.9606,
+     "glm guest": 0.96,
+     "boosting home": 0.9597,
+     "boosting guest": 0.9573
+    },
+    {
+     "region": "Franche-Comte",
+     "years": 135,
+     "claims": 8,
+     "column that differs most": "Density",
+     "PSI": 1.049,
+     "glm home": 1.3925,
+     "glm guest": 1.3929,
+     "boosting home": 1.3245,
+     "boosting guest": 1.3309
+    },
+    {
+     "region": "Haute-Normandie",
+     "years": 595,
+     "claims": 49,
+     "column that differs most": "Density",
+     "PSI": 0.406,
+     "glm home": 0.9447,
+     "glm guest": 0.9465,
+     "boosting home": 0.9312,
+     "boosting guest": 0.9354
+    },
+    {
+     "region": "Ile-de-France",
+     "years": 6326,
+     "claims": 556,
+     "column that differs most": "Density",
+     "PSI": 1.617,
+     "glm home": 0.9994,
+     "glm guest": 0.9771,
+     "boosting home": 0.9839,
+     "boosting guest": 1.0152
+    },
+    {
+     "region": "Languedoc-Roussillon",
+     "years": 3112,
+     "claims": 201,
+     "column that differs most": "Density",
+     "PSI": 1.027,
+     "glm home": 1.1309,
+     "glm guest": 1.135,
+     "boosting home": 1.1712,
+     "boosting guest": 1.1638
+    },
+    {
+     "region": "Limousin",
+     "years": 433,
+     "claims": 37,
+     "column that differs most": "Density",
+     "PSI": 2.164,
+     "glm home": 0.7037,
+     "glm guest": 0.6996,
+     "boosting home": 0.7642,
+     "boosting guest": 0.7531
+    },
+    {
+     "region": "Lorraine",
+     "years": 1588,
+     "claims": 99,
+     "column that differs most": "Density",
+     "PSI": 0.535,
+     "glm home": 1.0861,
+     "glm guest": 1.0903,
+     "boosting home": 1.0835,
+     "boosting guest": 1.0934
+    },
+    {
+     "region": "Midi-Pyrenees",
+     "years": 1350,
+     "claims": 70,
+     "column that differs most": "Density",
+     "PSI": 0.977,
+     "glm home": 1.3145,
+     "glm guest": 1.3239,
+     "boosting home": 1.3058,
+     "boosting guest": 1.3272
+    },
+    {
+     "region": "Nord-Pas-de-Calais",
+     "years": 2300,
+     "claims": 182,
+     "column that differs most": "Density",
+     "PSI": 0.478,
+     "glm home": 1.0657,
+     "glm guest": 1.0691,
+     "boosting home": 1.068,
+     "boosting guest": 1.0778
+    },
+    {
+     "region": "Pays-de-la-Loire",
+     "years": 4559,
+     "claims": 353,
+     "column that differs most": "Density",
+     "PSI": 0.83,
+     "glm home": 0.9206,
+     "glm guest": 0.9236,
+     "boosting home": 0.9386,
+     "boosting guest": 0.9407
+    },
+    {
+     "region": "Picardie",
+     "years": 769,
+     "claims": 59,
+     "column that differs most": "Density",
+     "PSI": 0.924,
+     "glm home": 1.0379,
+     "glm guest": 1.0348,
+     "boosting home": 1.0584,
+     "boosting guest": 1.0496
+    },
+    {
+     "region": "Poitou-Charentes",
+     "years": 2203,
+     "claims": 163,
+     "column that differs most": "Density",
+     "PSI": 1.514,
+     "glm home": 0.9516,
+     "glm guest": 0.9512,
+     "boosting home": 0.9715,
+     "boosting guest": 0.9745
+    },
+    {
+     "region": "Provence-Alpes-Cotes-D'Azur",
+     "years": 6892,
+     "claims": 598,
+     "column that differs most": "Density",
+     "PSI": 0.471,
+     "glm home": 0.9136,
+     "glm guest": 0.9023,
+     "boosting home": 0.9339,
+     "boosting guest": 0.9184
+    },
+    {
+     "region": "Rhone-Alpes",
+     "years": 8976,
+     "claims": 871,
+     "column that differs most": "Density",
+     "PSI": 0.22,
+     "glm home": 0.8423,
+     "glm guest": 0.8219,
+     "boosting home": 0.8478,
+     "boosting guest": 0.8182
+    }
+   ],
+   "glm, cost of a new region": {
+    "difference": 0.00085,
+    "low": 0.00063,
+    "high": 0.00107
+   },
+   "boosting, cost of a new region": {
+    "difference": 0.00185,
+    "low": 0.0014,
+    "high": 0.00228
+   },
+   "glm, mean error of the total": 0.0949,
+   "glm, mean error of the total, home": 0.074,
+   "boosting, mean error of the total": 0.0842,
+   "boosting, mean error of the total, home": 0.0665
+  }
+ },
+ "controls": {
+  "france": {
+   "claims shuffled, against flat": {
+    "difference": 0.00027,
+    "low": -0.00022,
+    "high": 0.00073
+   },
+   "exposure ignored, claims expected over seen": 0.5188,
+   "amount as an input, against LightGBM": {
+    "difference": -0.4235,
+    "low": -0.43209,
+    "high": -0.41465
+   },
+   "split by row, LightGBM, against by driver": {
+    "difference": 0.00029,
+    "low": -0.00023,
+    "high": 0.00079
+   },
+   "split by row, GLM, against by driver": {
+    "difference": 0.00016,
+    "low": -7e-05,
+    "high": 0.00039
+   },
+   "openml, claims expected over seen": 1.3359,
+   "current version, claims expected over seen": 0.9734,
+   "claims in training": 15780,
+   "claims in training, openml": 21597
+  }
+ },
+ "costs": {
+  "flat": {
+   "fit": 0.01,
+   "price": 0.0,
+   "priced": 271048
+  },
+  "glm": {
+   "fit": 1.39,
+   "price": 0.813,
+   "priced": 271048
+  },
+  "curves": {
+   "fit": 1.46,
+   "price": 0.573,
+   "priced": 271048
+  },
+  "boosting": {
+   "fit": 7.9,
+   "price": 5.108,
+   "priced": 271048
+  },
+  "boosting, one way": {
+   "fit": 7.8,
+   "price": 5.081,
+   "priced": 271048
+  },
+  "glm + correction": {
+   "fit": 3.68,
+   "price": 2.484,
+   "priced": 271048
+  }
+ }
+}
