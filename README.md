@@ -22,6 +22,8 @@ total? Does it let a forbidden feature, such as the sex of the driver, into the 
   <!--=fairness/belgium/glm/back door/mean effect/female:spct-->+0.1%<!--/--> against a price that is free of it by design. Equal mean
   prices for women and men cost no accuracy that shows.
 
+**Step by step:** [walkthrough.ipynb](walkthrough.ipynb) explains the project and trains the models on the French policies. Read it here, or run it with `uv run --group notebook jupyter lab walkthrough.ipynb`.
+
 ![Who is left with the losses?](docs/market.svg)
 
 ```mermaid

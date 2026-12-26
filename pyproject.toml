@@ -11,6 +11,7 @@ pricing = "fair_pricing.cli:main"
 
 [dependency-groups]
 dev = ["httpx", "pytest", "ruff"]
+notebook = ["jupyterlab", "matplotlib"]
 
 [build-system]
 requires = ["hatchling"]
