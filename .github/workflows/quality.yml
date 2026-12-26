@@ -1,3 +1,4 @@
+# No cache and no artifact: the policies must not stay behind on GitHub.
 # Trains the shipped tariffs from the publisher's data, runs the commands of the README on an empty machine, and turns
 # red if the French tariff sorts the test policies worse than the floor or misses the total by over 10%.
 name: Quality
@@ -16,10 +17,6 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - uses: astral-sh/setup-uv@v10.4.2
-      - uses: actions/cache@v6
-        with:
-          path: data
-          key: policies-${{ hashFiles('src/fair_pricing/data.py') }}
       - run: uv sync --locked
       - run: uv run pricing train
       - run: uv run pricing gate --gini "$FLOOR"
