@@ -1,0 +1,26 @@
+[project]
+name = "insurance-pricing-fairness-ml"
+version = "0.1.0"
+description = "Does gradient boosting price motor insurance better than an actuary's GLM, does it collect the right total, and does it use a forbidden feature through the back door?"
+requires-python = ">=3.12"
+license = "MIT"
+dependencies = ["fastapi", "lightgbm", "numpy", "pandas", "pyarrow", "rdata", "scikit-learn", "uvicorn"]
+
+[project.scripts]
+pricing = "fair_pricing.cli:main"
+
+[dependency-groups]
+dev = ["httpx", "pytest", "ruff"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/fair_pricing"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM", "C4"]
