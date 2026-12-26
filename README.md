@@ -3,6 +3,19 @@
 **Not insurance advice and not financial advice.** An independent portfolio project, not an insurer's or an employer's
 system. The data are real, public and without names; no row of them is in this repository.
 
+## The goal
+
+**The problem.** A motor insurer has to name a price before it knows what a customer will cost. The usual model, a GLM, is a
+table of factors that anyone can check. Machine learning promises a better price. But a price must also collect enough money,
+and it must not use what the law forbids.
+
+**The data and the method.** Two open files of real policies, from France and from Belgium. The GLM, LightGBM and a mixture of
+both learn how often customers have claims and how much the claims cost. They are compared once, on policies that nobody had
+looked at before.
+
+**What I learned.** How much machine learning gains depends on the country. A good order of the customers and a right total are two different
+things, and both have to be checked.
+
 Does gradient boosting price motor insurance better than the actuary's model (GLM), and does it still collect the right
 total? Does it let a forbidden feature, such as the sex of the driver, into the price through other columns?
 
@@ -22,7 +35,7 @@ total? Does it let a forbidden feature, such as the sex of the driver, into the 
   <!--=fairness/belgium/glm/back door/mean effect/female:spct-->+0.1%<!--/--> against a price that is free of it by design. Equal mean
   prices for women and men cost no accuracy that shows.
 
-**Step by step:** [walkthrough.ipynb](walkthrough.ipynb) explains the project and trains the models on the French policies. Read it here, or run it with `uv run --group notebook jupyter lab walkthrough.ipynb`.
+**Step by step:** [walkthrough.ipynb](walkthrough.ipynb) is a lesson from the raw data to the final exam: it explores the French policies, prepares them and trains the models one after the other. Read it here, or run it with `uv run --group notebook jupyter lab walkthrough.ipynb`.
 
 ![Who is left with the losses?](docs/market.svg)
 
