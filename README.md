@@ -47,12 +47,15 @@ flowchart LR
 version, <!--=controls/france/current version, claims expected over seen:f2-->0.97<!--/--> times. This project uses the current one.
 
 **2. The rows are not independent.** <!--=data/france/rows that share car and driver:pct-->93.9%<!--/--> of the
-<!--=data/france/policies:n-->677,991<!--/--> French rows share car, place and driver with another row, because a contract is cut whenever
-something changes. A split by row puts the same driver on both sides. I expected that to flatter the results, and measured
+<!--=data/france/policies:n-->677,991<!--/--> French rows share the same signature of car, place and driver with another row; a contract
+is cut whenever something changes. The data has no driver id. The key is built from columns that should stay the same from piece to piece (power, brand,
+fuel, density, region, and the age of the driver minus that of the car), so two different drivers can share one. A split by row
+puts the same signature on both sides. I expected that to flatter the results, and measured
 it with the same models, the same number of training rows and the same test policies. It does not: the deviance changes by
 <!--=controls/france/split by row, LightGBM, against by driver:gap-->+0.0003 (-0.0002 to +0.0008), not shown<!--/--> for LightGBM and by
-<!--=controls/france/split by row, GLM, against by driver:gap-->+0.0002 (-0.0001 to +0.0004), not shown<!--/--> for the GLM. I still split by car and driver, and draw
-whole drivers for every interval.
+<!--=controls/france/split by row, GLM, against by driver:gap-->+0.0002 (-0.0001 to +0.0004), not shown<!--/--> for the GLM. This has a limit: if the key joins
+too many drivers, the finding stands; if it misses some, because someone moved or changed the car, the same driver is on both
+sides in my split as well, and a gain from that could stay hidden. I still split by this key, and draw whole keys for every interval.
 
 ## Results
 
@@ -60,7 +63,7 @@ Scored once, after the [plan](docs/ANALYSIS_PLAN.md) and all settings were commi
 <!--=data/france/test/policies:n-->136,733<!--/--> French test policies (<!--=data/france/test/claims:n-->5,451<!--/--> claims,
 €<!--=data/france/test/euros:m-->9.86 million<!--/-->) and <!--=data/belgium/test/policies:n-->32,604<!--/--> Belgian ones
 (<!--=data/belgium/test/claims:n-->4,073<!--/--> claims, €<!--=data/belgium/test/euros:m-->5.19 million<!--/-->). A claim counts up to €100,000. Differences
-carry a 95% interval over cars and drivers; "not shown" means that it includes zero. Neither file has dates, so the split
+carry a 95% interval over these keys; "not shown" means that it includes zero. Neither file has dates, so the split
 is random and nothing here says how a price ages. Order and accuracy of the trees are means of three trainings; total,
 market and fairness use one.
 
